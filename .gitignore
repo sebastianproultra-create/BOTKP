@@ -1,0 +1,47 @@
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv
+
+# Archivos de música descargada
+musica/*.mp3
+musica/*.mp4
+musica/*.webm
+musica/*.m4a
+musica/*.flac
+musica/*.wav
+
+# Cache de imágenes
+image_cache/
+
+# Archivos de cuentas vinculadas
+lol_accounts.json
+
+# Archivos de lock de instancia
+.bot_instance.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
